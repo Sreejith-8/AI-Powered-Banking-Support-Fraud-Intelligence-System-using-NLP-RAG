@@ -1,0 +1,9 @@
+scikit-learn==1.6.1
+joblib
+numpy
+pandas
+faiss-cpu
+sentence-transformers
+vaderSentiment
+streamlit
+anthropic
